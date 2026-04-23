@@ -5,7 +5,7 @@ from ultralytics import YOLO
 
 # Download pt models from the official ultralyitcs repository
 # (eg for classification) https://docs.ultralytics.com/it/tasks/classify/#export
-baseDir = 'cls'
+baseDir = '.'
 models_dir = 'models'
 
 # assicurati che la cartella models/ esista
