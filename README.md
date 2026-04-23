@@ -9,11 +9,7 @@ Repository di modelli YOLO26 in formato `.onnx`, con script Python per conversio
 
 ## Modelli ONNX
 
-<<<<<<< HEAD
 Cartella principale dei modelli esportati 
-=======
-Cartella principale dei modelli esportati:
->>>>>>> e57b287ec86d2748deb00f0905ab95156b9fe9ca
 
 - [models/](./models/)
 
